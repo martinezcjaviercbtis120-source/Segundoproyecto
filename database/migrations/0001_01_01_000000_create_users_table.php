@@ -9,7 +9,7 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
-    public function up(): void
+    public function up(): void //todo lo que tenga que ver con la creacion de tablas
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
@@ -40,7 +40,7 @@ return new class extends Migration
     /**
      * Reverse the migrations.
      */
-    public function down(): void
+    public function down(): void //Todo lo que tenga que ver con la eliminacion de tablas
     {
         Schema::dropIfExists('users');
         Schema::dropIfExists('password_reset_tokens');
